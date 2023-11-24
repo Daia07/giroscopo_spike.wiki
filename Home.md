@@ -1,4 +1,3 @@
-Welcome to the giroscopo_spike wiki!
 # _**Giróscopo**_
 El **giróscopo** o **giroscopio** es un dispositivo mecánico utilizado para medir, mantener o cambiar la orientación en el espacio de algún aparato o vehículo. 
 Sirve para conocer el horizonte, debido a que siempre se mantendrá en una orientación perpendicular al plano o la superficie de la tierra, lo cual permite conocer y medir la orientación de un elemento, dispositivo o vehículo respecto al espacio.
