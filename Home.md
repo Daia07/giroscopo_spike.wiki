@@ -11,7 +11,7 @@ Está formado esencialmente por un cuerpo con simetría de rotación que gira al
 ## **Descripción**
 Además de los sensores externos del SPIKE, el concentrador SPIKE Prime tiene varios sensores integrados. Incluyendo un acelerómetro de tres ejes y un giroscopio de tres ejes.Estos dos sensores se encuentran combinados, permitiendo determinar su orientación (Adelante, atrás, arriba, abajo, lado derecho, lado izquierdo), así como gestos (Tocar, caer libremente y agitar).
 
-El buje puede determinar su rotación alrededor de cualquiera de sus tres ejes utilizando el sensor giroscópico. Las medidas se conocen como **cabeceo**, **balanceo** y **guiñada** (Yaw - Izquierda o Derecha). Para cada eje, el sensor giroscópico mide la velocidad de rotación en grados por segundo y realiza un seguimiento del ángulo total de rotación en grados.
+El buje puede determinar su rotación alrededor de cualquiera de sus tres ejes utilizando el sensor giroscópico. Las medidas se conocen como **cabeceo**, **balanceo** y **guiñada**. Para cada eje, el sensor giroscópico mide la velocidad de rotación en grados por segundo y realiza un seguimiento del ángulo total de rotación en grados.
 
 ![](https://community.legoeducation.com/user_content/photos/000/000/31/8fd9e4f51f35c06792ff1f3788cd5540-huge-pitch-yaw-and-roll-sketch.png)
 
