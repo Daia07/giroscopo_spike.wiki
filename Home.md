@@ -15,9 +15,9 @@ El buje puede determinar su rotación alrededor de cualquiera de sus tres ejes u
 
 ![](https://community.legoeducation.com/user_content/photos/000/000/31/8fd9e4f51f35c06792ff1f3788cd5540-huge-pitch-yaw-and-roll-sketch.png)
 
-Los ángulos de balanceo y cabeceo son cero cuando el buje descansa plano sobre la batería. Las posiciones cero para balanceo y cabeceo son independientes de la posición del buje cuando lo enciende. No hay forma de restablecer los puntos cero de cabeceo y balanceo. Pues se utiliza la gravedad para determinar lo que es una lectura 0.
+Los ángulos de **balanceo ** y **cabeceo **son cero cuando el buje descansa plano sobre la batería. Las posiciones cero para balanceo y cabeceo son independientes de la posición del buje cuando lo enciende. No hay forma de restablecer los puntos cero de cabeceo y balanceo. Pues se utiliza la gravedad para determinar lo que es una lectura 0.
 
-No obstante, la guiñada es diferente, se la puede establecer en 0 cuando se enciende. Además de restablecerla uno mismo. Debido a que, a diferencia de las otras dos, no tiene una brújula que le indique el norte y el sur. El sentido de las agujas del reloj es positivo en la medición.
+No obstante, la **guiñada ** es diferente, se la puede establecer en 0 cuando se enciende. Además de restablecerla uno mismo. Debido a que, a diferencia de las otras dos, no tiene una brújula que le indique el norte y el sur. El sentido de las agujas del reloj es positivo en la medición.
 
 ## **Función**
 Puede medir ángulos, crear robots de equilibrio y explorar la tecnología que impulsa una variedad de herramientas del mundo real. Suele ser sensible a los cambios en la dirección y la velocidad de rotación del robot, lo que puede ser utilizado para controlar movimientos y realizar acciones específicas en respuesta a estos cambios. 
