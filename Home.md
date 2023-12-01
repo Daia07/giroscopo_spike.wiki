@@ -8,7 +8,7 @@ Está formado esencialmente por un cuerpo con simetría de rotación que gira al
 
 # _**Giróscopo de Spike**_
 ## **Descripción**
-El SPIKE Prime tiene, además de los sensores externos, varios sensores integrados. Incluyendo un acelerómetro y un giroscopio de tres ejes cada uno. Estos dos sensores se encuentran combinados, permitiendo determinar su orientación (Adelante, atrás, arriba, abajo, derecho e izquierda), así como gestos (Tocar, caer libremente y agitar).
+El _SPIKE Prime_ tiene, además de los sensores externos, varios sensores integrados. Incluyendo un acelerómetro y un giroscopio de tres ejes cada uno. Estos dos sensores se encuentran combinados, permitiendo determinar su orientación (Adelante, atrás, arriba, abajo, derecho e izquierda), así como gestos (Tocar, caer libremente y agitar).
 
 El buje puede determinar su rotación alrededor de cualquiera de sus tres ejes utilizando el sensor giroscópico. Las medidas se conocen como **Balanceo** (Roll - X), **Cabeceo** (Pitch - Y) y **Guiñada** (Yaw - Z). Para cada eje, el sensor giroscópico mide la velocidad de rotación en grados por segundo y realiza un seguimiento del ángulo total de rotación en grados.
 
