@@ -19,13 +19,11 @@ Los ángulos de **balanceo** y **cabeceo** son cero cuando el buje descansa plan
 No obstante, la **guiñada** es diferente, se la puede establecer en 0 cuando se enciende. Además de restablecerla uno mismo. Debido a que, a diferencia de las otras dos, no tiene una brújula que le indique el norte y el sur. Cuando uno quiere restablecerla hay que tener en cuenta que el sentido de las agujas del reloj son los números positivo en la medición.
 
 ## **Función**
-Sirve para medir ángulos, crear robots de equilibrio y explorar la tecnología que impulsa una variedad de herramientas del mundo real. Suele ser sensible a los cambios en la dirección y la velocidad de rotación del robot, por lo que puede ser utilizado para controlar movimientos y realizar acciones específicas en respuesta a estos cambios. 
+Sirve para medir ángulos, la rotación y la orientación del robot. Crear robots de equilibrio, permitirles girar, balancearse y bailar.  Además de explorar la tecnología que impulsa una variedad de herramientas del mundo real.
 
-Suele, como otros sensores, sufrir un efecto llamado deriva, que es un efecto inicial que existe dentro del HUB en donde pierde la orientación, por lo que uno mismo debe realizar métodos para restablecerlo.
+Tiene una precisión de +/- 3 grados y puede medir hasta +/- 360 grados por segundo. 
 
-Esta pérdida de orientación provoca que el giroscopio no sea capaz de mantener una lectura precisa de la orientación del robot o del cambio de rotación. Como resultado, el robot puede tener dificultades para realizar movimientos precisos y mantener el equilibrio.
-
-Puede ocurrir por varias razones, como una calibración incorrecta del giroscopio, interferencias externas o desgaste físico del Lego Spike. Si el giroscopio no está correctamente calibrado, los datos de orientación pueden ser inexactos. Las interferencias externas, como campos magnéticos o vibraciones, también pueden afectar la precisión del giroscopio. Además, si el Lego Spike ha sufrido desgaste o daño físico, puede afectar el funcionamiento del giroscopio.
+Suele ser sensible a los cambios en la dirección y la velocidad de rotación del robot, lo que puede ser utilizado para controlar su movimiento y realizar acciones específicas en respuesta a estos cambios.
 
 ## _**Sobrecalentamiento del Spike**_
 Si bien el sobrecalentamiento del Lego Spike puede causar problemas en su funcionamiento, no está directamente relacionado con el giroscopio sino al rendimiento general del dispositivo, incluyendo los componentes electrónicos. 
