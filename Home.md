@@ -6,8 +6,6 @@ Está formado esencialmente por un cuerpo con simetría de rotación que gira al
 
 ![](https://upload.wikimedia.org/wikipedia/commons/c/ca/3D_Gyroscope-es.png)
 
-# _**Giróscopo de Spike**_
-## **Descripción**
 ## _**Sobrecalentamiento del Spike**_
 Si bien el sobrecalentamiento del Lego Spike puede causar problemas en su funcionamiento, no está directamente relacionado con el giroscopio sino al rendimiento general del dispositivo, incluyendo los componentes electrónicos. 
 
