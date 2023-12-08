@@ -19,9 +19,6 @@ En algunos casos es necesario **ajustar** de forma específica el ángulo del gi
 
 Otro problema puede ser la **deriva** del ángulo en donde existe la posibilidad de que el ángulo del giroscopio tenga lecturas que pueden cambiar incluso cuando el giroscopio está inmóvil. Para evitar esto, es importante asegurarse de que el HUB esté completamente inmóvil mientras es conectado y durante el arranque.
 
-## **Deja de responder de forma aleatoria** 
-En caso de que pase esto es posible que se deba a interferencias de otros dispositivos electrónicos.
-
 ## _**Sobrecalentamiento del Spike**_
 Si bien el sobrecalentamiento del Lego Spike puede causar problemas en su funcionamiento, no está directamente relacionado con el giroscopio sino al rendimiento general del dispositivo, incluyendo los componentes electrónicos. 
 
