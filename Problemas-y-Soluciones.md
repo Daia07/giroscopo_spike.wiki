@@ -14,9 +14,6 @@ Para que se inicialice correctamente es importante colocar el Spike sobre una su
 ## **Calibración incorrecta** 
 El giroscopio requiere una calibración adecuada para funcionar correctamente. Si no se calibra correctamente, los datos de orientación y rotación pueden ser inexactos. Por lo que hay que tener en cuenta que esto puede afectar la precisión de las mediciones del giroscopio y, por lo tanto, afectar el rendimiento y la funcionalidad del robot.
 
-## **Uso del giroscopio** 
-Evite utilizar el giroscopio para movimientos precisos. Es más adecuado para tareas de orientación general.
-
 ## **Ajuste del ángulo** 
 Es posible que sea necesario ajustar el ángulo del giroscopio. Por lo general, el valor debe ser inferior a 90 grados.
 
