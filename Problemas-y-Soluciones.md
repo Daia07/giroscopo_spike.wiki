@@ -1,4 +1,4 @@
-# **Deriva** 
+## **Deriva** 
 Suele, como otros sensores, sufrir un efecto llamado deriva, que es un efecto inicial que existe dentro del HUB en donde pierde la orientación o se le dificulta mantener un ángulo exacto, por lo que uno mismo debe realizar distintos métodos para restablecerlo. 
 
 Esta pérdida de orientación provoca que el giroscopio no sea capaz de mantener una lectura precisa de la orientación del robot o del cambio de rotación. Como resultado, el robot puede tener dificultades para realizar movimientos precisos o mantener el equilibrio.
