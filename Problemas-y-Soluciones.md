@@ -12,7 +12,7 @@ Si el giroscopio no se inicializa correctamente, se obtendrán lecturas de cero 
 Para que se inicialice correctamente es importante colocar el Spike sobre una superficie plana y estable al encenderlo, si el giroscopio se desvía, se lo puede apagar y desconectar los sensores que estén conectados. Después de mantenerlo apagado durante unos segundos, vuelva a enchufar los sensores y no toque el robot durante 5 a 10 segundos. Esto puede reinicializar el sensor giroscópico y ayudar a corregir cualquier desviación temporal del sensor.
 
 ## **Calibración incorrecta** 
-El giroscopio puede requerir una calibración adecuada para funcionar correctamente. Si no se calibra correctamente, los datos de orientación y rotación pueden ser inexactos.
+El giroscopio requiere una calibración adecuada para funcionar correctamente. Si no se calibra correctamente, los datos de orientación y rotación pueden ser inexactos. Por lo que hay que tener en cuenta que esto puede afectar la precisión de las mediciones del giroscopio y, por lo tanto, afectar el rendimiento y la funcionalidad del robot.
 
 ## **Uso del giroscopio** 
 Evite utilizar el giroscopio para movimientos precisos. Es más adecuado para tareas de orientación general.
