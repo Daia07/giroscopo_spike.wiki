@@ -1,4 +1,3 @@
-# _**Giróscopo de Spike**_
 ## _**Descripción**_
 El _SPIKE Prime_ tiene, además de los sensores externos, varios sensores integrados. Incluyendo un acelerómetro y un giroscopio de tres ejes cada uno. Estos dos sensores se encuentran combinados, permitiendo determinar su orientación (Adelante, atrás, arriba, abajo, derecha e izquierda), así como gestos (Tocar, caer libremente y agitar).
 
