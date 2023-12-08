@@ -15,7 +15,9 @@ Para que se inicialice correctamente es importante colocar el Spike sobre una su
 El giroscopio requiere una calibración adecuada para funcionar correctamente. Si no se calibra correctamente, los datos de orientación y rotación pueden ser inexactos. Por lo que hay que tener en cuenta que esto puede afectar la precisión de las mediciones del giroscopio y, por lo tanto, afectar el rendimiento y la funcionalidad del robot.
 
 ## **Ajuste del ángulo** 
-Es posible que sea necesario ajustar el ángulo del giroscopio. Por lo general, el valor debe ser inferior a 90 grados.
+En algunos casos es necesario **ajustar** de forma específica el ángulo del giroscopio para que funcione correctamente. Por ejemplo, al girar un robot 180 grados, el ángulo debe ser inferior a los 180 grados. Así para cada grado al que uno quiera llegar.
+
+Otro problema puede ser la **deriva** del ángulo en donde existe la posibilidad de que el ángulo del giroscopio tenga lecturas que pueden cambiar incluso cuando el giroscopio está inmóvil. Para evitar esto, es importante asegurarse de que el HUB esté completamente inmóvil mientras es conectado y durante el arranque.
 
 ## **Deja de responder de forma aleatoria** 
 En caso de que pase esto es posible que se deba a interferencias de otros dispositivos electrónicos.
