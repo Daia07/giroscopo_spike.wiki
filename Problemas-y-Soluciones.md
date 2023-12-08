@@ -25,5 +25,5 @@ Si bien el sobrecalentamiento del Lego Spike puede causar problemas en su funcio
 
 Está diseñado para funcionar dentro de ciertos límites de temperatura. Su sobrecalentamiento puede ocurrir si se utiliza durante períodos prolongados sin descanso, si se exponen a altas temperaturas ambientales o si se obstruyen los orificios de ventilación. Cuando se sobrecalienta, puede experimentar problemas como un rendimiento reducido, reinicios inesperados o incluso daños permanentes en los componentes electrónicos.
 
-## _**Versiones de Lego Spike**_
+## **Versiones de Lego Spike**
 No hay como tal algo que nos indique que las diferentes versiones de LEGO Spike afecten al giroscopio. Sin embargo, es posible que las diferentes versiones tengan características y especificaciones diferentes que puedan afectar el rendimiento general del robot, incluyendo el giroscopio. 
