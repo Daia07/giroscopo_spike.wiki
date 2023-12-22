@@ -3,7 +3,7 @@ El giroscopio, como otros sensores, suele sufrir un efecto llamado deriva, que e
 
 Esta pérdida de orientación provoca que el giroscopio no sea capaz de mantener una lectura precisa de la orientación del robot o del cambio de rotación. Como resultado, el robot puede tener dificultades para realizar movimientos precisos o mantener el equilibrio.
 
-Puede ocurrir por varias razones, como una calibración incorrecta del giroscopio, interferencias externas o desgaste físico del Lego Spike. Si el giroscopio no está correctamente calibrado, los datos de orientación pueden ser inexactos. Las interferencias externas, como campos magnéticos o vibraciones, también pueden afectar la precisión del giroscopio. Además, si el Lego Spike ha sufrido desgaste o daño físico, puede afectar el funcionamiento del giroscopio. Otro factor suele ser la fricción, la precisión de los motores y la programación.
+Puede ocurrir por varias razones, como una calibración incorrecta del giroscopio, interferencias externas o desgaste físico del Lego Spike. Si el giroscopio no está correctamente calibrado, los datos de orientación pueden ser inexactos. Las interferencias externas, como campos magnéticos o vibraciones, también pueden afectar la precisión del giroscopio. Además, si el Lego Spike ha sufrido desgaste o daño físico, puede afectar el funcionamiento del giroscopio.
 
 ## **Inicialización** 
 Si el giroscopio no se inicializa correctamente, se obtendrán lecturas de cero constantes en sus ejes de balanceo, cabeceo y guiñada. 
